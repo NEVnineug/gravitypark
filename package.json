@@ -1,0 +1,12 @@
+{
+  "name": "gravitypark-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Редизайн сайту ЖК Gravity Park — статичний сайт без залежностей",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "images": "python3 scripts/images.py",
+    "serve": "python3 -m http.server 8080 --directory docs"
+  }
+}
